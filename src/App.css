@@ -1,38 +1,363 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.main-nav{
+  align-self: center;
+  padding: 20px ;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-evenly;
+  border-top: 5px black;
+  /* border-bottom: 10px; */
+}
+.nav-box{
+   margin-right: 40px;
+   padding: 0 !important;
+   display: flex;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+.main-box{
+  display: flex;
+}
+.pargh p{
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.icon{
+  margin-right: 10px;
+  align-self: center;
+}
+/* ................................................................... */
+/* menubarcssssss */
+.menubarmain{
+  padding: 10px;
+  margin-left: 170px;
+  display: flex;
+  list-style: none;
+}
+.menubarmain li{
+  margin-right: 30px;
+  font-weight: 600;
+}
+.menubarsecond{
+  position: absolute;
+  right: 400px;
+  padding: 10px;
+  justify-content: flex-end;
+  /* margin-right: 170px; */
+  display: flex;
+  list-style: none;
+}
+.menubarsecond li{
+  margin-right: 20px;
+  font-weight: 600;
+}
+.menubarmain  li:hover {
+  cursor: default;
+  color: #195c5b;
+}
+/*......................................................................................... */
+.slid-1{
+  background-color: #e3dfd6;
+  height: 600px;
+}
+.btn1{
+  letter-spacing: 1px;
+  margin-top: 10px;
+  padding: 10px;
+  width: 140px;
+  height: 50px;
+  border-radius: 30px;
+  border: 1px;
+  background-color: #195c5b;
+  color: white;
+  margin-right: 20px;
+  font-family: Jost (woff2);
+}
+.btn1:hover{
+  background-color: #e3dfd6 ;
+  border: 1px #195c5b solid;
+  color: #195c5b;
+}
+.btn2{
+  letter-spacing: 1px;
+  margin-top: 40px;
+  padding: 10px;
+  width: 140px;
+  height: 50px;
+  border-radius: 30px;
+  border: 1px black solid;
+  background-color: #e3dfd6;
+  color: black;
+}
+.btn2:hover{
+  border: 1px #195c5b solid;  
+  color: #195c5b;
+}
+.sliderpage{
+  padding: 20px;
+  justify-content: space-between;
+}
+.slidertext{
+  padding: 150px 150px;
+}
+.imgpartslider{
+  padding: 40px 150px;
+}
+/* ......................................................... */
+.imgpart-section-third{
+  padding: 100px 200px;
+  display: flex !important;
+}
+.firstpart-img{
+  display: flex;
+}
+.visually-hidden{
+  display: none;
+}
+.firstpart-img > div,
+.secondpart-img > div {
+  overflow: hidden;        /* Isse image box se bahar nahi aayegi */
+  border-radius: 15px;     /* Jo border-radius aapne img par lagaya tha, wo yahan div par lagao */
+  display: inline-block;   /* Taaki div image ki width ke hisab se set ho jaye */
+}
+
+/* 2. Image ki normal halat */
+.imgpart-section-third img {
+  transition: transform 0.3s ease-in-out; /* Smooth zoom ke liye */
+  width: 100%;             /* Image apne div se bahar na jaye */
+  height: auto;            /* Height auto adjust hogi */
+  display: block;
+}
+
+/* 3. Hover karne par sirf andar ki image badi hogi */
+.imgpart-section-third img:hover {
+  transform: scale(1.1);   /* Image 10% zoom hogi, lekin box wahi rahega */
+}
+/* ............................. */
+.sldet {
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+.btnadd button{
+  border: 0px;
+  letter-spacing: 2px;
+  padding: 10px;
+  width: 150px;
+  background-color: #195c5b;
   color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.btnadd button:hover {
+  background-color: white;
+  color: #195c5b;
+  border: 1px solid black;
+}
+/* .......................................... */
+/* Container jahan background image set hogi */
+.parallax-container {
+  /* Apni pasand ki image ka URL yahan dalein */
+ background-image: linear-gradient(rgba(65, 62, 62, 0.247), rgba(243, 238, 238, 0.5)), 
+                    url('./image/best-theme-options-period.webp');
+                    /* url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80'); */
+  filter: grayscale(100%);
+  /* Image ko poori screen par fit karne ke liye */
+  background-size: cover;
+  background-position: center;
+  
+  /* CRITICAL: Yeh line image ko scroll hone se rokegi */
+  background-attachment: fixed;
+  
+  /* Kam se kam screen ki poori height cover kare */
+  min-height: 800px;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+.cards p{
+  color: #8f9193;
+}
+.cards:hover{
+    color: #2DB3B3 !important;
+}
+/* Title styling */
+.main-title {
+  text-align: center;
+  color: white;
+  font-family: sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Cards ko center me alignment dene ke liye */
+.cards-container {
+  display: flex !important;
+  
+}
+/* ................................................................. */
+.footer{
+  background-color: rgba(245, 245, 245, 1);
+  /* width: 100vw; */
+  /* height: 500px; */
+  padding: 100px 200px;
+}
+.fo-one img, .fo-one p{
+      margin-bottom: 20px;
+}
+.fo-two{
+  color: #195c5b;
+}
+.fo-two h5 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.fo-two p{
+  font-size: '15px' !important;
+  margin-bottom: 10px;
+}
+/* ///////.................................... */
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.product-card:hover img {
+  transform: scale(1.05);
+}
+.product-card:hover .quick-view-overlay {
+  opacity: 1 !important; /* image overlay ko show karne ke liye */
+}
+/* menubar css */
+/* Default state: Mega menu chhupa rahega */
+.mega-dropdown {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Hover State: Jab mouse Mega Menu text par jayega */
+.mega-trigger:hover .mega-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Links Hover Effects */
+.mega-dropdown a:hover {
+  color: #195c5b !important;
+  padding-left: 5px;
+}
+
+/* Normal items hover color change */
+.menubarmain li:hover, .menubarsecond li:hover {
+  color: #195c5b !important;
+}
+ul.menubarsecond{
+  margin-top: -30px;
+}
+/* contact compannat */
+input:focus, textarea:focus {
+  border-color: #195c5b !important;
+  box-shadow: 0 0 5px rgba(25, 92, 91, 0.2);
+}
+/* imgpart */
+/* Card hover effects */
+.premium-banner-card:hover img {
+  transform: scale(1.06); /* Image dheere se zoom hogi */
+}
+
+.premium-banner-card:hover .banner-overlay a {
+  opacity: 1 !important;
+  color: #195c5b !important; /* Text hover par arrow color link aapke teal me chamkega */
+  padding-left: 5px;
+}
+
+/* Responsive adjust for lower devices */
+@media (max-width: 768px) {
+  .imgpart-section-third {
+    flex-direction: column !important;
   }
-  to {
-    transform: rotate(360deg);
+}
+/* picpart */
+/* Review Cards Premium Interactive Effect */
+.testimonial-card:hover {
+  transform: translateY(-8px); /* Card halke se upar lift hoga */
+  box-shadow: 0 20px 40px rgba(25, 92, 91, 0.08) !important; /* Teal subtle glow shadow */
+  border-color: rgba(25, 92, 91, 0.2) !important;
+}
+
+/* Responsive view columns */
+@media (max-width: 992px) {
+  .reviews-grid {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
+/* footer */
+/* Footer Links Premium Hover Style */
+.fo-two ul li a:hover {
+  color: #195c5b !important; /* Text brand teal ho jayega */
+  padding-left: 6px; /* Halki si right shifting interactive feel degi */
+}
+
+/* Footer Grid Responsive Handler */
+@media (max-width: 768px) {
+  .footer-grid-section {
+    flex-direction: column !important;
+    gap: 30px !important;
+  }
+  
+  .footer-grid-section .fo-two {
+    border-bottom: 1px solid #f7fafc;
+    padding-bottom: 15px;
+  }
+}
+/* navbar */
+/* Fix Bootstrap Focus & Outline Glitch on Search Box */
+.navbar-search-input:focus {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: #fafafa !important; /* Dynamic touch gray fill */
+}
+
+/* Subtle Hover Effect for Lens Button */
+.navbar-search-btn:hover {
+  background-color: #124544 !important; /* Premium deep shade of your brand color */
+  transition: background-color 0.2s ease;
+}
+
+/* Premium Navigation Hover System */
+.nav-action-item {
+  transition: background-color 0.2s ease;
+}
+
+.nav-action-item:hover {
+  background-color: #f7fafc; /* Card container shading */
+}
+
+.nav-action-item:hover .nav-icon-element {
+  color: #195c5b !important; /* Icon shifts to your theme color */
+  transform: translateY(-1px);
+}
+
+/* Fully Responsive Breakdown Rules */
+@media (max-width: 991px) {
+  .premium-header-nav .nav-container {
+    flex-direction: column !important;
+    gap: 15px !important;
+    padding: 15px 10px;
+  }
+  .premium-header-nav .search-form {
+    max-width: 100% !important;
+    width: 100%;
+  }
+  .premium-header-nav .nav-actions-wrapper {
+    width: 100%;
+    justify-content: space-around;
+    gap: 5px;
+  }
+  .premium-header-nav .sub-text {
+    display: none; /* Safely hides subtitle on smaller devices to block cluttering */
   }
 }
